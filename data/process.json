@@ -1,0 +1,30 @@
+[
+  {
+    "step": "01",
+    "period": "Day 01",
+    "title": "Footage Audit & Hook Cut",
+    "summary": "I review your raw takes, pick the strongest opening 3 seconds, and trim pauses or retakes into a clear story flow.",
+    "deliverables": ["Hook selection", "Pause & retake trim", "Story pacing map"]
+  },
+  {
+    "step": "02",
+    "period": "Day 01–02",
+    "title": "Rhythm Cut & Sound Bed",
+    "summary": "Punch-in camera cuts land on natural breath shifts, backed by subtle risers, room-tone smoothing, and music ducked under voice.",
+    "deliverables": ["Punch-in cadence", "Audio ducking mix", "Transition SFX"]
+  },
+  {
+    "step": "03",
+    "period": "Day 02–03",
+    "title": "Motion Cards & Type",
+    "summary": "Custom title cards, animated counters, location pills, and callouts are built to match the exact palette and lighting of your shoot.",
+    "deliverables": ["Motion callouts", "Editorial captions", "Custom UI cards"]
+  },
+  {
+    "step": "04",
+    "period": "Day 03",
+    "title": "Color Grade & Export",
+    "summary": "Skin tones and contrast are balanced in Rec.709, then exported as crisp 1080p vertical masters alongside clean feed cover frames.",
+    "deliverables": ["Rec.709 color grade", "1080×1920 master", "Clean feed poster"]
+  }
+]

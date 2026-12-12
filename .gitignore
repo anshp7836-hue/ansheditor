@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules
+/.next/
+/.next-prod/
+/out/
+
+# Local environment
+.env
+.env*.local
+
+# Debug & Build cache
+npm-debug.log*
+tsconfig.tsbuildinfo
+.DS_Store

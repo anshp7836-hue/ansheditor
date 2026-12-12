@@ -1,0 +1,61 @@
+{
+  "editor": {
+    "name": "Ansh",
+    "role": "Video Editor & Motion Designer",
+    "tagline": "Tight pacing, custom motion graphics, and clean sound design for vertical video.",
+    "location": "Remote · Worldwide",
+    "year": "2026",
+    "email": "anshp7836@gmail.com",
+    "instagram": "https://www.instagram.com/anshpal.editor/",
+    "instagramHandle": "@anshpal.editor",
+    "availability": "Available for Projects",
+    "bioLead": "I cut raw talking-head shoots, podcasts, and property clips into tight vertical reels built to hold attention past three seconds.",
+    "bioBody": "Every cut balances natural vocal rhythm, custom motion cards, and clean sound mixing from the first trim through final color grading."
+  },
+  "pillars": [
+    {
+      "id": "pacing",
+      "badge": "Retention Pacing",
+      "tapeColor": "olive",
+      "description": "Clean dead-air trims, breath-synced punch-ins, and natural visual shifts every 2 to 4 seconds without dizzy clutter."
+    },
+    {
+      "id": "motion",
+      "badge": "Custom Motion Graphics",
+      "tapeColor": "blush",
+      "description": "Custom title cards, animated counters, and UI callouts styled directly around your footage colors."
+    },
+    {
+      "id": "sound",
+      "badge": "Color & Sound Mix",
+      "tapeColor": "amber",
+      "description": "Clear voice leveling, subtle transition risers, music beds ducked cleanly under speech, and warm cinema color grading."
+    }
+  ],
+  "specs": [
+    { "label": "Primary Aspect", "value": "9:16 Vertical (1080×1920)" },
+    { "label": "Frame Rates", "value": "30fps & 60fps Masters" },
+    { "label": "Color Pipeline", "value": "Rec.709 Cinema Grade" },
+    { "label": "Turnaround", "value": "48–72 Hours per Reel" }
+  ],
+  "services": [
+    {
+      "id": "reels",
+      "name": "Short-Form Retention Reel",
+      "turnaround": "48–72 hrs",
+      "description": "Full raw-to-master edit with punch-in cuts, editorial captions, custom motion graphics, sound mix, and color grade."
+    },
+    {
+      "id": "podcast",
+      "name": "Podcast & Creator Cut",
+      "turnaround": "48 hrs",
+      "description": "Multi-speaker clip cut from long episodes with visual inserts and crisp pacing."
+    },
+    {
+      "id": "realestate",
+      "name": "Property & Brand Showcase",
+      "turnaround": "72 hrs",
+      "description": "Location headers, staged room cards, view-proof montages, and balanced natural color grading."
+    }
+  ]
+}

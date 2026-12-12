@@ -1,0 +1,238 @@
+[
+  {
+    "id": "creators-club",
+    "title": "Creators Club: Community Growth",
+    "shortTitle": "Creators Club",
+    "category": "Podcast & Creator",
+    "tag": "Creator Podcast",
+    "duration": "0:50",
+    "durationSec": 49.85,
+    "fps": "30fps",
+    "resolution": "1080×1920",
+    "accent": "#E8863A",
+    "tapeTone": "amber",
+    "videoSrc": "/videos/creators-club-final.mp4",
+    "rawSrc": "/videos/creators-club-raw.mp4",
+    "posterSrc": "/posters/creators-club.jpg",
+    "cardPreviewSrc": "/posters/creators-club-card.jpg",
+    "summary": "Two-host podcast cut pairing tight dialogue pacing with animated calendar cards, paper-cut illustrations, and clean audio mixing.",
+    "motiveBehindVideo": "Static two-shot podcast clips lose mobile viewers inside four seconds. I paced this fifty-second clip around visual metaphors so every point about creator isolation lands clearly on a small phone screen.",
+    "howIEdited": [
+      "Cut out dead pauses and switched between both hosts right on breath shifts so the conversation flows naturally.",
+      "Built a 2021–2025 calendar rewind card and an illustrated Tall Poppy paper-cut plate to break up long talking segments.",
+      "Balanced both voices over a light acoustic track and added warm edge highlights on key spoken phrases."
+    ],
+    "craftHighlights": [
+      "Breath-timed cuts across two camera angles",
+      "Illustrated Tall Poppy paper-cut transition plate",
+      "Animated 5-year calendar rewind and +340% growth chart"
+    ],
+    "beats": [
+      {
+        "time": 0,
+        "label": "0:00 · Hook Opener",
+        "note": "Warm studio color grade with subtle contour highlight",
+        "frameSrc": "/frames/creators-club/beat-0.jpg"
+      },
+      {
+        "time": 6,
+        "label": "0:06 · Calendar Rewind",
+        "note": "Animated 2021–2025 timeline odometer card",
+        "frameSrc": "/frames/creators-club/beat-1.jpg"
+      },
+      {
+        "time": 13,
+        "label": "0:13 · Search UI Callout",
+        "note": "Floating question bar timed to co-host cut",
+        "frameSrc": "/frames/creators-club/beat-2.jpg"
+      },
+      {
+        "time": 21,
+        "label": "0:21 · Editorial Plate",
+        "note": "Illustrated Tall Poppy Syndrome transition card",
+        "frameSrc": "/frames/creators-club/beat-3.jpg"
+      },
+      {
+        "time": 34,
+        "label": "0:34 · Growth Payoff",
+        "note": "Segmented tab bar and +340% momentum chart",
+        "frameSrc": "/frames/creators-club/beat-4.jpg"
+      }
+    ],
+    "outcomeTag": "+340% Growth Chart Cut"
+  },
+  {
+    "id": "luxury-real-estate",
+    "title": "South Portland Property Showcase",
+    "shortTitle": "South Portland",
+    "category": "Real Estate",
+    "tag": "Luxury Real Estate",
+    "duration": "0:25",
+    "durationSec": 24.59,
+    "fps": "30fps",
+    "resolution": "1080×1920",
+    "accent": "#C98B2B",
+    "tapeTone": "olive",
+    "videoSrc": "/videos/luxury-real-estate-final.mp4",
+    "rawSrc": "/videos/luxury-real-estate-raw.mp4",
+    "posterSrc": "/posters/luxury-real-estate.jpg",
+    "cardPreviewSrc": "/posters/luxury-real-estate-card.jpg",
+    "summary": "Agent spotlight built around a clear location badge, marble staging plates, dusk home exteriors, and real view counts.",
+    "motiveBehindVideo": "Local sellers scrolling social feeds want proof of neighborhood results right away. I structured this edit to establish the South Portland market in three seconds, then walk viewers from home staging to proven listing reach.",
+    "howIEdited": [
+      "Opened with a clean South Portland, ME location badge and gold serif type over natural daylight footage.",
+      "Styled a marble staging plate and twilight exterior showcase modeled after print real estate brochures.",
+      "Timed the 46,446 view-proof collage and key drop cut directly to rhythmic percussion hits."
+    ],
+    "craftHighlights": [
+      "South Portland location pill and gold serif titles",
+      "Marble staging card with crisp architectural framing",
+      "46,446 view-proof collage and key drop finale"
+    ],
+    "beats": [
+      {
+        "time": 0,
+        "label": "0:00 · Agent Intro",
+        "note": "Location pill header and warm headline glow",
+        "frameSrc": "/frames/luxury-real-estate/beat-0.jpg"
+      },
+      {
+        "time": 4,
+        "label": "0:04 · Home Staging Plate",
+        "note": "Step 01 marble preparation card",
+        "frameSrc": "/frames/luxury-real-estate/beat-1.jpg"
+      },
+      {
+        "time": 9,
+        "label": "0:09 · Twilight Architecture",
+        "note": "Step 02 dusk exterior framing and viewfinder marks",
+        "frameSrc": "/frames/luxury-real-estate/beat-2.jpg"
+      },
+      {
+        "time": 14,
+        "label": "0:14 · Social Proof Collage",
+        "note": "Multi-reel 46,446 view callout montage",
+        "frameSrc": "/frames/luxury-real-estate/beat-3.jpg"
+      },
+      {
+        "time": 19,
+        "label": "0:19 · Key Drop Close",
+        "note": "Physical key insert into final results line",
+        "frameSrc": "/frames/luxury-real-estate/beat-4.jpg"
+      }
+    ],
+    "outcomeTag": "46,446 Views Proof"
+  },
+  {
+    "id": "flip-the-switch",
+    "title": "Flip The Switch Mindset Cut",
+    "shortTitle": "Flip The Switch",
+    "category": "Motion Edits",
+    "tag": "Mindset Reel",
+    "duration": "0:16",
+    "durationSec": 15.67,
+    "fps": "30fps",
+    "resolution": "1080×1920",
+    "accent": "#189AD6",
+    "tapeTone": "sky",
+    "videoSrc": "/videos/flip-the-switch-final.mp4",
+    "rawSrc": "/videos/flip-the-switch-raw.mp4",
+    "posterSrc": "/posters/flip-the-switch.jpg",
+    "cardPreviewSrc": "/posters/flip-the-switch-card.jpg",
+    "summary": "Fast 16-second edit pairing dark studio close-ups with a cool compass dial and a metallic toggle switch insert.",
+    "motiveBehindVideo": "Short mindset clips work best when contrast lands fast without busy overlays. I focused the entire sixteen seconds around two physical visuals: a true-north compass and a metal toggle switch.",
+    "howIEdited": [
+      "Cut out micro-hesitations and added a tight 1.18x punch-in over dark studio shadows to hold eye contact.",
+      "Contrasted the warm speaker grade with a cool pale compass plate timed to the word 'responsibility'.",
+      "Layered a crisp metal switch sound and animated toggle plate right on the final line."
+    ],
+    "craftHighlights": [
+      "Tight 16-second pacing with zero filler frames",
+      "Animated compass dial timed to vocal emphasis",
+      "Metal toggle switch insert on the closing line"
+    ],
+    "beats": [
+      {
+        "time": 0,
+        "label": "0:00 · Studio Hook",
+        "note": "Strikethrough caption over tight close-up",
+        "frameSrc": "/frames/flip-the-switch/beat-0.jpg"
+      },
+      {
+        "time": 6,
+        "label": "0:06 · Precision Compass",
+        "note": "Pale glacier plate with rotating dial",
+        "frameSrc": "/frames/flip-the-switch/beat-1.jpg"
+      },
+      {
+        "time": 11,
+        "label": "0:11 · Lower-Third Cadence",
+        "note": "Quick cut back to speaker with vertical rail cue",
+        "frameSrc": "/frames/flip-the-switch/beat-2.jpg"
+      },
+      {
+        "time": 13,
+        "label": "0:13 · Mechanical Switch",
+        "note": "Toggle switch sound and visual close",
+        "frameSrc": "/frames/flip-the-switch/beat-3.jpg"
+      }
+    ],
+    "outcomeTag": "16s High-Contrast Pacing"
+  },
+  {
+    "id": "resilience-editorial",
+    "title": "Resilience & Glory Story Cut",
+    "shortTitle": "Resilience & Glory",
+    "category": "Motion Edits",
+    "tag": "Storytelling Edit",
+    "duration": "0:22",
+    "durationSec": 21.73,
+    "fps": "30fps",
+    "resolution": "1080×1920",
+    "accent": "#0F8E7A",
+    "tapeTone": "blush",
+    "videoSrc": "/videos/resilience-editorial-final.mp4",
+    "rawSrc": "/videos/resilience-editorial-raw.mp4",
+    "posterSrc": "/posters/resilience-editorial.jpg",
+    "cardPreviewSrc": "/posters/resilience-editorial-card.jpg",
+    "summary": "Outdoor podcast story cut into animated pulse graphs, a radial step counter, and side-by-side comparison columns.",
+    "motiveBehindVideo": "The speaker draws a sharp line between staying comfortable and getting up twenty-one times. I kept his outdoor footage clean at the start, then illustrated the climb through clear data graphics.",
+    "howIEdited": [
+      "Left the opening full-bleed with light word highlights so viewers connect with the speaker's voice first.",
+      "Built a 118 BPM pulse graph and radial ring counter stepping cleanly from 20 falls to 21 rises.",
+      "Finished on a side-by-side '0 Falls vs. 21 Rises' column graphic timed to the last spoken word."
+    ],
+    "craftHighlights": [
+      "Full-bleed opening keeping natural speaker presence",
+      "118 BPM pulse line and 21-step ring counter",
+      "0 Falls vs. 21 Rises side-by-side bar finale"
+    ],
+    "beats": [
+      {
+        "time": 0,
+        "label": "0:00 · Full-Bleed Intro",
+        "note": "Natural speaker opening with soft word lift",
+        "frameSrc": "/frames/resilience-editorial/beat-0.jpg"
+      },
+      {
+        "time": 5,
+        "label": "0:05 · Recovery Pulse",
+        "note": "Animated 118 BPM pulse graph and badge",
+        "frameSrc": "/frames/resilience-editorial/beat-1.jpg"
+      },
+      {
+        "time": 9,
+        "label": "0:09 · 20 → 21 Step Gauge",
+        "note": "Ring counter stepping from 20 falls to 21 rises",
+        "frameSrc": "/frames/resilience-editorial/beat-2.jpg"
+      },
+      {
+        "time": 16,
+        "label": "0:16 · Courage Bar Chart",
+        "note": "Fall vs. Rise comparison column finale",
+        "frameSrc": "/frames/resilience-editorial/beat-3.jpg"
+      }
+    ],
+    "outcomeTag": "21-Step Visual Arc"
+  }
+]
